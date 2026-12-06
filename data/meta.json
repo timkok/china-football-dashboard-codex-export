@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:55:51.765Z",
+  "updatedAt": "2026-12-06T06:02:56.018Z",
   "mode": "fallback",
   "sources": [
     {
@@ -8,7 +8,7 @@
       "url": "https://www.cfl-china.cn/",
       "isOfficial": true,
       "status": "error",
-      "lastFetchedAt": "2026-12-05T19:55:51.765Z"
+      "lastFetchedAt": "2026-12-06T06:02:56.018Z"
     },
     {
       "id": "sina-sports",
@@ -16,7 +16,7 @@
       "url": "https://sports.sina.com.cn/csl/table/",
       "isOfficial": false,
       "status": "ok",
-      "lastFetchedAt": "2026-12-05T19:55:51.765Z"
+      "lastFetchedAt": "2026-12-06T06:02:56.018Z"
     },
     {
       "id": "qiumiwu",
@@ -24,7 +24,7 @@
       "url": "https://www.qiumiwu.com/league/zhongchao/standings",
       "isOfficial": false,
       "status": "unused",
-      "lastFetchedAt": "2026-12-05T19:55:51.765Z"
+      "lastFetchedAt": "2026-12-06T06:02:56.018Z"
     }
   ],
   "leagues": {
