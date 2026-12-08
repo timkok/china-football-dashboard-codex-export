@@ -1,6 +1,6 @@
 {
   "status": "error",
-  "attemptedAt": "2026-12-07T08:48:41.336Z",
+  "attemptedAt": "2026-12-08T01:23:04.843Z",
   "lastSuccessAt": "2026-12-05T19:58:23.511Z",
-  "error": "HTTP 403: https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2025"
+  "error": "Unexpected season label"
 }
