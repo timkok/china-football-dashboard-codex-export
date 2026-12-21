@@ -1,8 +1,6 @@
 {
-  "status": "ok",
-  "attemptedAt": "2026-12-21T04:13:58.130Z",
-  "requested": 0,
-  "fetched": 0,
-  "errors": [],
-  "lastSuccessAt": "2026-12-18T22:22:31.977Z"
+  "status": "error",
+  "attemptedAt": "2026-12-21T06:05:50.254Z",
+  "lastSuccessAt": "2026-12-18T22:22:31.977Z",
+  "error": "Unexpected season label"
 }
