@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:11:11.434Z",
+  "updatedAt": "2026-12-23T14:13:04.250Z",
   "status": "error",
   "mode": "third_party",
   "source": "Transfermarkt",
@@ -10,22 +10,22 @@
     {
       "level": "warning",
       "source": "tm-com-attendance",
-      "message": "https://www.transfermarkt.com/chinese-super-league/besucherzahlen/wettbewerb/CSL returned 405"
+      "message": "Transfermarkt attendance table not found"
     },
     {
       "level": "warning",
       "source": "tm-com-development",
-      "message": "https://www.transfermarkt.com/chinese-super-league/besucherzahlenentwicklung/wettbewerb/CSL returned 405"
+      "message": "Transfermarkt attendance table not found"
     },
     {
       "level": "warning",
       "source": "tm-uk-development",
-      "message": "https://www.transfermarkt.co.uk/chinese-super-league/besucherzahlenentwicklung/wettbewerb/CSL returned 405"
+      "message": "Transfermarkt attendance table not found"
     },
     {
       "level": "warning",
       "source": "tm-jp-attendance",
-      "message": "https://www.transfermarkt.jp/chinese-super-league/besucherzahlen/wettbewerb/CSL returned 405"
+      "message": "Transfermarkt attendance table not found"
     }
   ]
 }
