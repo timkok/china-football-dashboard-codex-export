@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:38:00.243Z",
+  "updatedAt": "2027-01-01T07:29:49.616Z",
   "status": "error",
   "mode": "third_party",
   "source": "Transfermarkt",
@@ -10,22 +10,22 @@
     {
       "level": "warning",
       "source": "tm-com-attendance",
-      "message": "Attendance data has too few teams: 0"
+      "message": "Transfermarkt attendance table not found"
     },
     {
       "level": "warning",
       "source": "tm-com-development",
-      "message": "Attendance data has too few teams: 0"
+      "message": "Transfermarkt attendance table not found"
     },
     {
       "level": "warning",
       "source": "tm-uk-development",
-      "message": "Attendance data has too few teams: 0"
+      "message": "Transfermarkt attendance table not found"
     },
     {
       "level": "warning",
       "source": "tm-jp-attendance",
-      "message": "Attendance data has too few teams: 0"
+      "message": "Transfermarkt attendance table not found"
     }
   ]
 }
