@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "attemptedAt": "2027-01-01T23:17:16.064Z",
-  "requested": 240,
-  "fetched": 240,
+  "attemptedAt": "2027-01-02T05:01:11.634Z",
+  "requested": 0,
+  "fetched": 0,
   "errors": [],
-  "lastSuccessAt": "2027-01-01T23:19:48.947Z"
+  "lastSuccessAt": "2027-01-01T23:19:48.945Z"
 }
